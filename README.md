@@ -1,3 +1,55 @@
+# frontend26-83682
+
+Frontend del sistema de gestión para una **clínica veterinaria**, desarrollado
+como proyecto de la asignatura de programación (2026).
+
+## Stack
+
+- **Angular 19**
+- ng-bootstrap · FontAwesome
+- Plantilla de administración **Datta Able** (MIT, CodedThemes)
+
+## Módulos
+
+Gestión de clientes y mascotas, formularios de registro, login con token JWT
+contra el backend y menús dinámicos por sesión.
+
+## Cómo ejecutarlo
+
+Requisitos: Node.js y Angular CLI.
+
+```bash
+npm install
+ng serve
+```
+
+Queda disponible en `http://localhost:4200`. Requiere el backend corriendo:
+[backend2026-83682](https://github.com/fioreMelodie/backend2026-83682).
+
+## Ramas
+
+| Rama | Contenido |
+|---|---|
+| `master` | Base de la plantilla |
+| `gmora` | Rama de desarrollo, aquí está el proyecto de la clínica |
+
+> El código del proyecto está en la rama `gmora`.
+
+## Créditos
+
+Este repositorio es una copia del proyecto de clase original de
+[@giovannimora0527](https://github.com/giovannimora0527) ([frontend26-83682](https://github.com/giovannimora0527/frontend26-83682)),
+conservada aquí con su historial completo. La autoría de los commits originales
+es suya; los commits posteriores a esta nota son aportes propios.
+
+La plantilla base es [Datta Able](https://github.com/codedthemes/datta-able-free-angular-admin-template)
+de CodedThemes, bajo licencia MIT.
+
+---
+
+<details>
+<summary>README original de la plantilla Datta Able</summary>
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Price](https://img.shields.io/badge/price-FREE-0098f7.svg)](https://codedthemes.com/item/datta-able-angular-lite/)
 [![GitHub package version](https://img.shields.io/github/package-json/v/codedthemes/datta-able-free-angular-admin-template)](https://github.com/codedthemes/datta-able-free-angular-admin-template/)
@@ -109,3 +161,5 @@ To report a bug, please submit an [issue](https://github.com/codedthemes/datta-a
 - Dribbble [https://dribbble.com/codedthemes](https://dribbble.com/codedthemes)
 - Facebook [https://www.facebook.com/codedthemes](https://www.facebook.com/codedthemes)
 - Twitter [https://twitter.com/codedthemes](https://twitter.com/codedthemes)
+
+</details>
